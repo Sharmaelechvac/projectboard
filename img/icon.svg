@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none" role="img" aria-label="ProjectBoard app icon, Address Grid, on navy">
+  <rect width="256" height="256" rx="57" fill="#264387"/>
+  <defs>
+    <g id="pb-house-light">
+      <path fill="#FFFFFF" d="M8 36 L49 14 L90 36 L82 36 L82 70 L16 70 L16 36 Z"/>
+      <path fill="#F0A846" d="M16 70 H82 V86 Q82 90 78 90 H20 Q16 90 16 86 Z"/>
+    </g>
+    <g id="pb-house-ready">
+      <path fill="#F0A846" d="M8 36 L49 14 L90 36 L82 36 L82 86 Q82 90 78 90 H20 Q16 90 16 86 V36 Z"/>
+    </g>
+  </defs>
+  <use href="#pb-house-light" x="24" y="24"/>
+  <use href="#pb-house-ready" x="134" y="24"/>
+  <use href="#pb-house-light" x="24" y="134"/>
+  <use href="#pb-house-light" x="134" y="134"/>
+</svg>
